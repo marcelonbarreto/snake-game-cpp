@@ -1,6 +1,8 @@
 # Snake Game (C++ & SFML)
 
 Jogo clássico da cobrinha desenvolvido em C++ utilizando a biblioteca gráfica SFML.
+<img width="494" height="356" alt="image" src="https://github.com/user-attachments/assets/4070e26e-665f-4e46-a9e8-986d90034857" />
+
 
 ## Funcionalidades
 - Sprites personalizados em pixel art com rotação dinâmica da cabeça
