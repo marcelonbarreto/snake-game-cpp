@@ -1,0 +1,5 @@
+sfml-app
+main.o
+highscore.txt
+*:Zone.Identifier
+.vscode/
